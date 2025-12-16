@@ -1,0 +1,8 @@
+node_modules/
+ios/Pods/
+mobile/ios/Pods/
+.expo/
+.expo-shared/
+.DS_Store
+
+
